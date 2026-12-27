@@ -1,0 +1,6 @@
+    1  sudo apt update -y
+    2  sudo apt install apache2 -y
+    3  sudo systemctl enable apache2
+    4  sudo rm -rf /var/www/html/index.html
+    5  sudo chown -R ubuntu:ubuntu /var/www/html
+    6  sudo chmod -R 755 /var/www/html
